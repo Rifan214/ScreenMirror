@@ -1,0 +1,49 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Packaging and build outputs
+build/
+dist/
+*.egg-info/
+*.spec
+pip-wheel-metadata/
+
+# Test and coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime output
+logs/
+*.log
+
+# Generated app data
+.android_usb_viewer/
+screenshots/*
+recordings/*
+
+# Temporary files
+*.tmp
+*.temp
+
